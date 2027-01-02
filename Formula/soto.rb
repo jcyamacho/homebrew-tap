@@ -1,8 +1,8 @@
 class Soto < Formula
   desc "Manage Git worktrees as workspaces"
   homepage "https://github.com/jcyamacho/soto"
-  url "https://github.com/jcyamacho/soto/archive/refs/tags/v0.0.8.tar.gz"
-  sha256 "beff9024d4cf63606a8d7b4af0d74d2e9c1353a77297ab15505deefa80226dc3"
+  url "https://github.com/jcyamacho/soto/archive/refs/tags/v0.0.9.tar.gz"
+  sha256 "144473f7ba4db5adbd835124de2432fdd0a93cb219cce75537e9929f3c6cf511"
 
   depends_on "go" => :build
 
